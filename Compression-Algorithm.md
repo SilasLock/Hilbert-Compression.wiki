@@ -2,7 +2,7 @@ I've designed a lossy compression algorithm that outperforms standard JPEG compr
 
 Here's Hilbert compression compared to JPEG compression:
 ![Comparison of methods](https://github.com/SilasLock/Hilbert-Compression/blob/master/Comparison%20of%20methods.png)
-Both are compressed to around 6% of their original size, yet JPEG compression is already starting to show its flaws. The 8 by 8 squares of pixels which are individually compressed in the left-most image are becoming unpleasantly visible, while Hilbert compression displays no such artifacts.
+Both are compressed to around 6% of their original size, yet JPEG compression is already starting to show its flaws. The 8 by 8 squares of pixels which are individually compressed in the left-most image have become unpleasantly visible, while Hilbert compression displays no such artifacts.
 
 Hilbert compression also retains a decent level of image quality for very heavily compressed images.
 ![Compressed to 2%](https://github.com/SilasLock/Hilbert-Compression/blob/master/Two%20percent.png)
